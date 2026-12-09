@@ -64,7 +64,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 116.44231054284539;
+        stroke-dashoffset: 114.74901400312353;
       }
     }
   
@@ -96,7 +96,7 @@
 <g transform="translate(0.00 13.96) scale(0.9850)">
 
         <title id="c0-titleId">Trang Nguyen&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="c0-descId">Total Stars Earned: 21, Total Commits  (last year) : 414, Total PRs: 108, Total Issues: 222, Contributed to (last year): 1</desc>
+        <desc id="c0-descId">Total Stars Earned: 21, Total Commits  (last year) : 435, Total PRs: 113, Total Issues: 222, Contributed to (last year): 1</desc>
         
 
         
@@ -170,7 +170,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >414</text>
+      >435</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c0-stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -185,7 +185,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >108</text>
+      >113</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="c0-stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -348,7 +348,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="159.48"
+          width="158.89"
           height="8"
           fill="#3572A5"
         />
@@ -356,9 +356,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="159.48"
+          x="158.89"
           y="0"
-          width="77.29"
+          width="78.19"
           height="8"
           fill="#3178c6"
         />
@@ -366,9 +366,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="236.76999999999998"
+          x="237.07999999999998"
           y="0"
-          width="68.81"
+          width="68.89"
           height="8"
           fill="#f1e05a"
         />
@@ -376,9 +376,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="305.58"
+          x="305.96999999999997"
           y="0"
-          width="41.74"
+          width="41.58"
           height="8"
           fill="#e34c26"
         />
@@ -386,9 +386,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="347.32"
+          x="347.54999999999995"
           y="0"
-          width="31.67"
+          width="31.55"
           height="8"
           fill="#00ADD8"
         />
@@ -396,9 +396,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="378.99"
+          x="379.09999999999997"
           y="0"
-          width="11.12"
+          width="11.07"
           height="8"
           fill="#DA5B0B"
         />
@@ -406,9 +406,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="390.11"
+          x="390.16999999999996"
           y="0"
-          width="17.27"
+          width="17.25"
           height="8"
           fill="#663399"
         />
@@ -416,9 +416,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="397.38"
+          x="397.41999999999996"
           y="0"
-          width="15.96"
+          width="15.940000000000001"
           height="8"
           fill="#41b883"
         />
@@ -426,9 +426,9 @@
         <rect
           mask="url(#c1-rect-mask)"
           data-testid="lang-progress"
-          x="403.34"
+          x="403.35999999999996"
           y="0"
-          width="14.96"
+          width="14.940000000000001"
           height="8"
           fill="#89e051"
         />
@@ -438,7 +438,7 @@
           data-testid="lang-progress"
           x="408.29999999999995"
           y="0"
-          width="11.71"
+          width="11.7"
           height="8"
           fill="#e38c00"
         />
@@ -449,42 +449,42 @@
     <g class="c1-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='c1-lang-name'>
-        Python 38.90%
+        Python 38.75%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="c1-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='c1-lang-name'>
-        TypeScript 18.85%
+        TypeScript 19.07%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c1-stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='c1-lang-name'>
-        JavaScript 16.78%
+        JavaScript 16.80%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="c1-stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='c1-lang-name'>
-        HTML 10.18%
+        HTML 10.14%
       </text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="c1-stagger" style="animation-delay: 1050ms">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
       <text data-testid="lang-name" x="15" y="10" class='c1-lang-name'>
-        Go 7.72%
+        Go 7.69%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="c1-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
       <text data-testid="lang-name" x="15" y="10" class='c1-lang-name'>
-        Jupyter Notebook 2.71%
+        Jupyter Notebook 2.70%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -505,7 +505,7 @@
     <g class="c1-stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class='c1-lang-name'>
-        Shell 1.21%
+        Shell 1.20%
       </text>
     </g>
   </g><g transform="translate(0, 100)">
@@ -530,12 +530,12 @@
 <g transform="translate(0.00 12.50) scale(1.0000)">
 
 <title id="c2-titleId">Streak Stats</title>
-<desc id="c2-descId">Total contributions 690 in 2026, current streak 2 days, longest streak 17 days.</desc>
+<desc id="c2-descId">Total contributions 716 in 2026, current streak 2 days, longest streak 17 days.</desc>
 
 
 <line x1="153.33" y1="28" x2="153.33" y2="170" stroke="#e4e2e2" stroke-width="1"/>
 <line x1="306.67" y1="28" x2="306.67" y2="170" stroke="#e4e2e2" stroke-width="1"/>
-<text x="76.67" y="80" text-anchor="middle" class="c2-num c2-fi" style="animation-delay:.6s">690</text>
+<text x="76.67" y="80" text-anchor="middle" class="c2-num c2-fi" style="animation-delay:.6s">716</text>
 <text x="76.67" y="116" text-anchor="middle" class="c2-lbl c2-fi" style="animation-delay:.7s">Total Contributions</text>
 <text x="76.67" y="146" text-anchor="middle" class="c2-dts c2-fi" style="animation-delay:.8s">Jan 1, 2026 - Present</text>
 <defs><mask id="c2-ringMask"><rect width="460" height="195" fill="#fff"/><ellipse cx="230.00" cy="32" rx="13" ry="18" fill="#000"/></mask></defs>
